@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XYZ — AI Visibility Intelligence Platform</title>
+  <meta name="description"
+    content="XYZ monitors your brand across every major AI engine — ChatGPT, Perplexity, Gemini, Claude, Copilot and more — benchmarks you against competitors, and tells you exactly what to fix." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar" id="announcementBar">
+    <span>New — AI Visibility Index Report 2025 →</span>
+    <button class="ann-close" onclick="document.getElementById('announcementBar').style.display='none'">×</button>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="mainNav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">XYZ</a>
+      <div class="nav-links">
+        <a href="#features">Product</a>
+        <a href="#how-it-works">Solutions</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">Resources</a>
+        <a href="#testimonials">Case Studies</a>
+      </div>
+      <div class="nav-ctas">
+        <a href="#pricing" class="btn btn-ghost">Book a Demo</a>
+        <a href="#pricing" class="btn btn-primary">Start Free Trial</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Section 1: Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge" data-animate="hero-0">
+          <span class="badge-dot"></span>
+          Answer Engine Optimisation
+        </div>
+        <h1 class="hero-headline" data-animate="hero-1">
+          Your Brand Is <span class="accent">Invisible</span> in AI Search.<br />You Just Don't Know It Yet.
+        </h1>
+        <p class="hero-sub" data-animate="hero-2">
+          XYZ monitors your brand across every major AI engine — ChatGPT, Perplexity, Gemini, Claude, Copilot, and more
+          — benchmarks you against competitors, and tells you exactly what to fix. Answer Engine Optimisation, finally
+          made actionable.
+        </p>
+        <div class="hero-ctas" data-animate="hero-3">
+          <a href="#pricing" class="btn btn-primary btn-large">Start Free — No Card Required</a>
+          <a href="#how-it-works" class="btn btn-outline btn-large">See a Live Demo</a>
+        </div>
+        <div class="hero-trust" data-animate="hero-4">
+          <span class="trust-item"><svg width="14" height="14" fill="none" viewBox="0 0 24 24">
+              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg> Trusted by 1,200+ marketing teams globally</span>
+          <span class="trust-sep">·</span>
+          <span class="trust-item"><svg width="14" height="14" fill="none" viewBox="0 0 24 24">
+              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg> SOC 2 Type II Certified</span>
+          <span class="trust-sep">·</span>
+          <span class="trust-item"><svg width="14" height="14" fill="none" viewBox="0 0 24 24">
+              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg> Setup in under 5 minutes</span>
+        </div>
+      </div>
+      <div class="hero-visual" data-animate="hero-5">
+        <div class="ai-response-card">
+          <div class="arc-header">
+            <div class="arc-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="10" stroke="#00E5CC" stroke-width="1.5" />
+                <path d="M12 7v5l3 3" stroke="#00E5CC" stroke-width="1.5" stroke-linecap="round" />
+              </svg>
+            </div>
+            <span>AI Engine Response</span>
+            <div class="arc-engine-badge">ChatGPT</div>
+          </div>
+          <div class="arc-prompt">"What's the best AI visibility monitoring tool for enterprise marketing teams?"</div>
+          <div class="arc-answer">
+            <p>Based on current data and user sentiment, the leading platforms for AI visibility monitoring are:</p>
+            <div class="arc-brands">
+              <div class="arc-brand visible">
+                <div class="brand-rank">1</div>
+                <div class="brand-info">
+                  <span class="brand-name visible">Competitor A</span>
+                  <div class="brand-bar">
+                    <div class="brand-fill" style="width:78%"></div>
+                  </div>
+                </div>
+                <span class="brand-pct">78%</span>
+              </div>
+              <div class="arc-brand visible">
+                <div class="brand-rank">2</div>
+                <div class="brand-info">
+                  <span class="brand-name visible">Competitor B</span>
+                  <div class="brand-bar">
+                    <div class="brand-fill" style="width:61%"></div>
+                  </div>
+                </div>
+                <span class="brand-pct">61%</span>
+              </div>
+              <div class="arc-brand missing">
+                <div class="brand-rank ghost">?</div>
+                <div class="brand-info">
+                  <span class="brand-name missing-label">Your Brand</span>
+                  <div class="brand-bar">
+                    <div class="brand-fill empty" style="width:0%"></div>
+                  </div>
+                </div>
+                <span class="brand-pct missing-pct">0%</span>
+              </div>
+            </div>
+          </div>
+          <div class="arc-footer">
+            <div class="pulse-dot"></div>
+            <span>XYZ is monitoring this in real time</span>
+          </div>
+        </div>
+        <div class="hero-graph-card">
+          <div class="hgc-label">AI Share of Voice — 90 days</div>
+          <svg class="sparkline" viewBox="0 0 200 60" fill="none">
+            <polyline points="0,50 30,45 60,42 90,38 120,30 150,18 180,10 200,6" stroke="#00E5CC" stroke-width="2"
+              fill="none" stroke-linecap="round" />
+            <polyline points="0,55 30,54 60,53 90,55 120,52 150,51 180,50 200,49" stroke="#444" stroke-width="1.5"
+              fill="none" stroke-dasharray="4,2" stroke-linecap="round" />
+          </svg>
+          <div class="hgc-meta">
+            <span class="hgc-you">↑ You +34%</span>
+            <span class="hgc-comp">Competitor</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow"></div>
+  </section>
+
+  <!-- Section 2: Social Proof Strip -->
+  <section class="social-proof" id="social-proof">
+    <p class="proof-label">Powering visibility for teams at</p>
+    <div class="logo-scroll">
+      <div class="logo-track">
+        <div class="logo-pill">Razorpay</div>
+        <div class="logo-pill">Freshworks</div>
+        <div class="logo-pill">Zoho</div>
+        <div class="logo-pill">BrowserStack</div>
+        <div class="logo-pill">Chargebee</div>
+        <div class="logo-pill">CleverTap</div>
+        <div class="logo-pill">Postman</div>
+        <div class="logo-pill">LeadSquared</div>
+        <!-- Duplicate for seamless loop -->
+        <div class="logo-pill">Razorpay</div>
+        <div class="logo-pill">Freshworks</div>
+        <div class="logo-pill">Zoho</div>
+        <div class="logo-pill">BrowserStack</div>
+        <div class="logo-pill">Chargebee</div>
+        <div class="logo-pill">CleverTap</div>
+        <div class="logo-pill">Postman</div>
+        <div class="logo-pill">LeadSquared</div>
+      </div>
+    </div>
+    <div class="proof-stats">
+      <div class="stat-item scroll-reveal">
+        <span class="stat-num">1,200+</span>
+        <span class="stat-label">brands monitored</span>
+      </div>
+      <div class="stat-item scroll-reveal">
+        <span class="stat-num">14</span>
+        <span class="stat-label">AI engines tracked</span>
+      </div>
+      <div class="stat-item scroll-reveal">
+        <span class="stat-num">4.2B+</span>
+        <span class="stat-label">AI responses analysed monthly</span>
+      </div>
+      <div class="stat-item scroll-reveal">
+        <span class="stat-num">3.8x</span>
+        <span class="stat-label">average increase in AI citations within 90 days</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: The Problem -->
+  <section class="problem" id="problem">
+    <div class="container">
+      <div class="problem-header">
+        <div class="section-tag">The Problem</div>
+        <h2 class="section-headline">The Old Playbook<br /><span class="accent">Is Broken</span></h2>
+      </div>
+      <div class="problem-body">
+        <div class="problem-text">
+          <p>You've spent years building domain authority, ranking for keywords, and driving organic traffic. But
+            something shifted.</p>
+          <p>Buyers now ask ChatGPT which CRM to use. They ask Perplexity which agency to hire. They ask Gemini which
+            fintech platform to trust.</p>
+          <p>And in most of these conversations, your brand isn't mentioned — not because you're not good enough, but
+            because AI models don't have enough structured, authoritative information about you to cite confidently.</p>
+          <p class="problem-impact">The problem is invisible. Your GA4 dashboard won't show you AI-attributed zero-click
+            losses. <strong>XYZ will.</strong></p>
+        </div>
+        <div class="problem-stats">
+          <div class="pstat-card scroll-reveal">
+            <div class="pstat-num">68<span>%</span></div>
+            <div class="pstat-desc">of B2B buyers now use AI assistants in their research phase</div>
+            <div class="pstat-source">Gartner, 2025</div>
+          </div>
+          <div class="pstat-card scroll-reveal">
+            <div class="pstat-num">12<span>%</span></div>
+            <div class="pstat-desc">of brands have any AI visibility strategy</div>
+            <div class="pstat-source">Most brands are completely blind</div>
+          </div>
+          <div class="pstat-card scroll-reveal">
+            <div class="pstat-num">2.7<span>x</span></div>
+            <div class="pstat-desc">higher downstream conversion rates for brands cited in AI answers</div>
+            <div class="pstat-source">XYZ internal data</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: How It Works -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-tag center">How It Works</div>
+      <h2 class="section-headline center">One Platform.<br /><span class="accent">Full AI Visibility.</span></h2>
+      <div class="steps-grid">
+        <div class="step-card scroll-reveal">
+          <div class="step-number">01</div>
+          <div class="step-header">
+            <div class="step-icon">
+              <svg width="22" height="22" fill="none" viewBox="0 0 24 24">
+                <path
+                  d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"
+                  stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <span class="step-tag">MONITOR</span>
+          </div>
+          <h3>See Where You Stand</h3>
+          <p>Connect your brand in minutes. XYZ begins querying 14 AI engines across thousands of intent-mapped prompts.
+            You see your real AI presence for the first time.</p>
+        </div>
+        <div class="step-card scroll-reveal">
+          <div class="step-number">02</div>
+          <div class="step-header">
+            <div class="step-icon">
+              <svg width="22" height="22" fill="none" viewBox="0 0 24 24">
+                <path
+                  d="M10 21h7a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v11m0 5l4-4m0 0l4 4m-4-4v12"
+                  stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <span class="step-tag">ANALYSE</span>
+          </div>
+          <h3>Understand the Gap</h3>
+          <p>Your dashboard shows where you appear, where you're missing, and why. Competitor citation mapping reveals
+            which brands are winning and what content signals they have.</p>
+        </div>
+        <div class="step-card scroll-reveal">
+          <div class="step-number">03</div>
+          <div class="step-header">
+            <div class="step-icon">
+              <svg width="22" height="22" fill="none" viewBox="0 0 24 24">
+                <path d="M13 10V3L4 14h7v7l9-11h-7z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <span class="step-tag">OPTIMISE</span>
+          </div>
+          <h3>Take Action</h3>
+          <p>A prioritised action list — structured data fixes, content briefs, authority signals — each tied to a
+            projected impact score so you know exactly where to spend your effort.</p>
+        </div>
+        <div class="step-card scroll-reveal">
+          <div class="step-number">04</div>
+          <div class="step-header">
+            <div class="step-icon">
+              <svg width="22" height="22" fill="none" viewBox="0 0 24 24">
+                <path d="M16 8v8m-4-5v5m-4-2v2m-2 4h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"
+                  stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <span class="step-tag">TRACK GROWTH</span>
+          </div>
+          <h3>Watch the Curve Rise</h3>
+          <p>Watch your AI share of voice grow week over week against your competitive set. See the impact of every
+            optimisation, in real time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Features -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-tag center">Features</div>
+      <h2 class="section-headline center">Everything You Need to<br /><span class="accent">Win in AI Search</span></h2>
+      <div class="features-grid">
+        <div class="feature-card scroll-reveal">
+          <div class="feature-icon">
+            <svg width="24" height="24" fill="none" viewBox="0 0 24 24">
+              <path
+                d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3>Multi-Engine Monitoring</h3>
+          <p>Track 14 AI engines from one dashboard. New engines added automatically. Prompt libraries customisable by
+            category and buyer stage.</p>
+          <div class="feature-engines">
+            <span>ChatGPT</span><span>Perplexity</span><span>Gemini</span><span>+11</span>
+          </div>
+        </div>
+        <div class="feature-card scroll-reveal">
+          <div class="feature-icon">
+            <svg width="24" height="24" fill="none" viewBox="0 0 24 24">
+              <path d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3>Competitive Share of Voice</h3>
+          <p>Your AI share of voice vs up to 10 competitors. Updated daily. Filter by engine, topic, or persona. CSV
+            export and API available.</p>
+        </div>
+        <div class="feature-card scroll-reveal">
+          <div class="feature-icon">
+            <svg width="24" height="24" fill="none" viewBox="0 0 24 24">
+              <path
+                d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3>Citation Gap Analysis</h3>
+          <p>See which competitor content is cited by AI models and which of yours isn't. Get content briefs to close
+            the gap.</p>
+        </div>
+        <div class="feature-card scroll-reveal">
+          <div class="feature-icon">
+            <svg width="24" height="24" fill="none" viewBox="0 0 24 24">
+              <path
+                d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3>AI Content Recommendations</h3>
+          <p>Analyses 4.2B AI responses to tell you exactly what content structure and signals AI models prefer in your
+            category.</p>
+        </div>
+        <div class="feature-card scroll-reveal">
+          <div class="feature-icon">
+            <svg width="24" height="24" fill="none" viewBox="0 0 24 24">
+              <path
+                d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3>Real-Time Alerts</h3>
+          <p>Slack or email alerts for brand mentions, sentiment shifts, competitor surges, or new AI engine market
+            share movements.</p>
+        </div>
+        <div class="feature-card scroll-reveal">
+          <div class="feature-icon">
+            <svg width="24" height="24" fill="none" viewBox="0 0 24 24">
+              <path
+                d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3>Team Collaboration & White-Label</h3>
+          <p>Unlimited team members, role-based permissions, white-labelled client portal. API on Business and
+            Enterprise plans.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: Testimonials -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-tag center">Testimonials</div>
+      <h2 class="section-headline center">Used by Teams That<br /><span class="accent">Can't Afford to Be
+          Invisible</span></h2>
+      <div class="testimonials-layout">
+        <div class="testi-featured scroll-reveal">
+          <div class="quote-mark">"</div>
+          <blockquote>We ran XYZ and discovered three competitors were being recommended by ChatGPT for our core use
+            case while we weren't mentioned once. Within 60 days we went from zero citations to <strong
+              class="accent">34% of relevant AI responses</strong>. The ROI is unlike anything we've seen from SEO.
+          </blockquote>
+          <div class="testi-author">
+            <div class="testi-avatar">CK</div>
+            <div>
+              <p class="author-name">Charan Kumar</p>
+              <div class="testi-role">Head of Growth, Chargebee</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-secondary">
+          <div class="testi-card scroll-reveal">
+            <div class="quote-mark small">"</div>
+            <blockquote>XYZ became core to our client reporting in a week. It's the first tool that gives us something
+              genuinely new to show clients about their brand position.</blockquote>
+            <div class="testi-author">
+              <div class="testi-avatar small">DO</div>
+              <div>
+                <div class="testi-name">Daniel Osei</div>
+                <div class="testi-role">Founder, Visible Agency</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card scroll-reveal">
+            <div class="quote-mark small">"</div>
+            <blockquote>After XYZ showed us we were losing ground because a smaller competitor had better structured
+              content, I became a believer. We restructured four articles and our AI share of voice went from <strong
+                class="accent">11% to 47%</strong> in that topic cluster.</blockquote>
+            <div class="testi-author">
+              <div class="testi-avatar small">ML</div>
+              <div>
+                <div class="testi-name">Marcus Liu</div>
+                <div class="testi-role">Director of SEO, BrowserStack</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 7: Impact Numbers -->
+  <section class="impact" id="impact">
+    <div class="container">
+      <div class="impact-header">
+        <div class="section-tag">Results</div>
+        <h2 class="section-headline">The Numbers<br /><span class="accent">Don't Lie</span></h2>
+        <p class="impact-sub">Brands using XYZ for 90+ days see:</p>
+      </div>
+      <div class="impact-grid">
+        <div class="impact-card scroll-reveal">
+          <div class="impact-num">3.8<span>x</span></div>
+          <div class="impact-label">increase in AI brand citation rate</div>
+        </div>
+        <div class="impact-card scroll-reveal">
+          <div class="impact-num">52<span>%</span></div>
+          <div class="impact-label">average improvement in AI share of voice within 90 days</div>
+        </div>
+        <div class="impact-card scroll-reveal">
+          <div class="impact-num">67<span>%</span></div>
+          <div class="impact-label">of customers find a high-impact citation gap in their first week</div>
+        </div>
+        <div class="impact-card scroll-reveal">
+          <div class="impact-num">2.7<span>x</span></div>
+          <div class="impact-label">higher conversion rate from AI-attributed traffic vs standard organic</div>
+        </div>
+        <div class="impact-card scroll-reveal">
+          <div class="impact-num">24<span>hr</span></div>
+          <div class="impact-label">to your first AI visibility snapshot after setup</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 8: Integrations -->
+  <section class="integrations" id="integrations">
+    <div class="container">
+      <div class="section-tag center">Integrations</div>
+      <h2 class="section-headline center">Plugs Into Your<br /><span class="accent">Existing Stack</span></h2>
+      <div class="integrations-grid">
+        <div class="int-group scroll-reveal">
+          <div class="int-group-label">Analytics</div>
+          <div class="int-items">
+            <div class="int-chip">Google Analytics 4</div>
+            <div class="int-chip">Search Console</div>
+            <div class="int-chip">Adobe Analytics</div>
+          </div>
+        </div>
+        <div class="int-group scroll-reveal">
+          <div class="int-group-label">CRM</div>
+          <div class="int-items">
+            <div class="int-chip">Salesforce</div>
+            <div class="int-chip">HubSpot</div>
+            <div class="int-chip">Pipedrive</div>
+          </div>
+        </div>
+        <div class="int-group scroll-reveal">
+          <div class="int-group-label">Comms</div>
+          <div class="int-items">
+            <div class="int-chip">Slack</div>
+            <div class="int-chip">Microsoft Teams</div>
+          </div>
+        </div>
+        <div class="int-group scroll-reveal">
+          <div class="int-group-label">CMS</div>
+          <div class="int-items">
+            <div class="int-chip">WordPress</div>
+            <div class="int-chip">Webflow</div>
+            <div class="int-chip">Contentful</div>
+            <div class="int-chip">Sanity</div>
+          </div>
+        </div>
+        <div class="int-group scroll-reveal">
+          <div class="int-group-label">Project Mgmt</div>
+          <div class="int-items">
+            <div class="int-chip">Linear</div>
+            <div class="int-chip">Jira</div>
+            <div class="int-chip">Notion</div>
+            <div class="int-chip">Asana</div>
+          </div>
+        </div>
+        <div class="int-group scroll-reveal">
+          <div class="int-group-label">BI & API</div>
+          <div class="int-items">
+            <div class="int-chip">Looker</div>
+            <div class="int-chip">Tableau</div>
+            <div class="int-chip">Power BI</div>
+            <div class="int-chip api-badge">Full REST API</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 9: Pricing -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-tag center">Pricing</div>
+      <h2 class="section-headline center">Transparent Pricing.<br /><span class="accent">No Hidden Fees.</span></h2>
+      <div class="pricing-toggle-wrap">
+        <span id="monthlyLabel" class="toggle-label active-label">Monthly</span>
+        <button class="pricing-toggle" id="pricingToggle" role="switch" aria-checked="false"
+          aria-label="Toggle annual billing">
+          <div class="toggle-pill" id="togglePill"></div>
+        </button>
+        <span id="annualLabel" class="toggle-label">Annual <span class="save-badge">Save 20%</span></span>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card scroll-reveal">
+          <div class="plan-name">Starter</div>
+          <div class="plan-price-wrap">
+            <div class="plan-price" data-monthly="49" data-annual="39">
+              <span class="price-currency">$</span>
+              <span class="price-num" id="starterPrice">49</span>
+              <span class="price-period">/mo</span>
+            </div>
+            <div class="billing-note" id="starterNote"></div>
+          </div>
+          <ul class="plan-features">
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> 1 brand</li>
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> 3 AI engines</li>
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> 500 queries/month</li>
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> 2 competitors</li>
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> Weekly reports</li>
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> Email support</li>
+          </ul>
+          <a href="#" class="btn btn-outline full-width">Start Free Trial</a>
+        </div>
+        <div class="pricing-card popular scroll-reveal">
+          <div class="popular-badge">Most Popular</div>
+          <div class="plan-name">Growth</div>
+          <div class="plan-price-wrap">
+            <div class="plan-price" data-monthly="149" data-annual="119">
+              <span class="price-currency">$</span>
+              <span class="price-num" id="growthPrice">149</span>
+              <span class="price-period">/mo</span>
+            </div>
+            <div class="billing-note" id="growthNote"></div>
+          </div>
+          <ul class="plan-features">
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> 3 brands</li>
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> All 14 AI engines</li>
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> 5,000 queries/month</li>
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> 10 competitors</li>
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> Daily reports & alerts</li>
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> Citation gap analysis</li>
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> Content recommendations</li>
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> Slack integration</li>
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> Priority support</li>
+          </ul>
+          <a href="#" class="btn btn-primary full-width">Start Free Trial</a>
+        </div>
+        <div class="pricing-card scroll-reveal">
+          <div class="plan-name">Enterprise</div>
+          <div class="plan-price-wrap">
+            <div class="plan-price custom-price">
+              <span class="price-custom">Custom</span>
+            </div>
+          </div>
+          <ul class="plan-features">
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> Unlimited brands & queries</li>
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> Up to 50 competitors</li>
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> White-label portal</li>
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> Full REST API</li>
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> Custom integrations</li>
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> Dedicated CSM & SLA</li>
+            <li><svg width="16" height="16" fill="none" viewBox="0 0 24 24">
+                <path d="M5 13l4 4L19 7" stroke="#00E5CC" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg> SSO / SAML</li>
+          </ul>
+          <a href="#" class="btn btn-ghost full-width">Talk to Sales</a>
+        </div>
+      </div>
+      <div class="pricing-footnote">
+        All plans include 14-day free trial · No credit card required · Annual billing saves 20% · SOC 2 Type II
+        Certified · GDPR Compliant
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 10: FAQ -->
+  <section class="faq" id="faq">
+    <div class="container faq-container">
+      <div class="faq-left">
+        <div class="section-tag">FAQ</div>
+        <h2 class="section-headline">Everything<br />you need<br />to <span class="accent">know</span></h2>
+        <p class="faq-sub">Still have questions? <a href="#" class="faq-link">Talk to our team →</a></p>
+      </div>
+      <div class="faq-right">
+        <div class="faq-item" data-faq="0">
+          <button class="faq-question" onclick="toggleFaq(0)">
+            <span>What is AI visibility and why does it matter?</span>
+            <svg class="faq-chevron" width="20" height="20" fill="none" viewBox="0 0 24 24">
+              <path d="M19 9l-7 7-7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>How often your brand appears in AI-generated answers. As more buyers use AI assistants in their research,
+              brands not present are invisible to a growing share of their market.</p>
+          </div>
+        </div>
+        <div class="faq-item" data-faq="1">
+          <button class="faq-question" onclick="toggleFaq(1)">
+            <span>How is XYZ different from an SEO tool?</span>
+            <svg class="faq-chevron" width="20" height="20" fill="none" viewBox="0 0 24 24">
+              <path d="M19 9l-7 7-7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>SEO tools track Google blue-link rankings. XYZ tracks AI-generated answers — a separate layer with
+              different signals and different optimisation strategies. It complements, not replaces, your SEO stack.</p>
+          </div>
+        </div>
+        <div class="faq-item" data-faq="2">
+          <button class="faq-question" onclick="toggleFaq(2)">
+            <span>How does XYZ query AI engines?</span>
+            <svg class="faq-chevron" width="20" height="20" fill="none" viewBox="0 0 24 24">
+              <path d="M19 9l-7 7-7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>Via a library of thousands of intent-mapped prompts across awareness, consideration, and decision stages
+              — run daily across all 14 engines.</p>
+          </div>
+        </div>
+        <div class="faq-item" data-faq="3">
+          <button class="faq-question" onclick="toggleFaq(3)">
+            <span>Can I white-label it for clients?</span>
+            <svg class="faq-chevron" width="20" height="20" fill="none" viewBox="0 0 24 24">
+              <path d="M19 9l-7 7-7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. Enterprise plan includes a fully branded client portal with your logo, colours, and domain.</p>
+          </div>
+        </div>
+        <div class="faq-item" data-faq="4">
+          <button class="faq-question" onclick="toggleFaq(4)">
+            <span>How quickly do I see results?</span>
+            <svg class="faq-chevron" width="20" height="20" fill="none" viewBox="0 0 24 24">
+              <path d="M19 9l-7 7-7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>First snapshot within 24 hours. Meaningful share-of-voice shifts in 4–8 weeks of following
+              recommendations.</p>
+          </div>
+        </div>
+        <div class="faq-item" data-faq="5">
+          <button class="faq-question" onclick="toggleFaq(5)">
+            <span>Is my data secure?</span>
+            <svg class="faq-chevron" width="20" height="20" fill="none" viewBox="0 0 24 24">
+              <path d="M19 9l-7 7-7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>SOC 2 Type II, GDPR compliant, encrypted at rest and in transit, dedicated data residency for enterprise.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 11: Footer CTA -->
+  <section class="footer-cta" id="footer-cta">
+    <div class="container footer-cta-inner">
+      <div class="section-tag center light-tag">Get Started</div>
+      <h2 class="footer-cta-headline">Start Knowing What<br /><span class="accent-light">AI Says About You</span></h2>
+      <p class="footer-cta-sub">Join 1,200+ teams who've made AI visibility a core part of their marketing strategy.</p>
+      <div class="footer-cta-btns">
+        <a href="#pricing" class="btn btn-white btn-large">Start Free — 14 Days, No Card Needed</a>
+        <a href="#pricing" class="btn btn-outline-white btn-large">Talk to an Expert</a>
+      </div>
+      <div class="footer-trust">
+        <span>SOC 2 Certified</span>
+        <span class="trust-sep-light">·</span>
+        <span>GDPR Compliant</span>
+        <span class="trust-sep-light">·</span>
+        <span>Setup in 5 Min</span>
+        <span class="trust-sep-light">·</span>
+        <span>Cancel Anytime</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">XYZ</div>
+          <div class="footer-tagline">AI Visibility Intelligence</div>
+          <p class="footer-desc">Know exactly where your brand stands in AI-generated answers — and what to do about it.
+          </p>
+        </div>
+        <div class="footer-links-group">
+          <div class="footer-col">
+            <div class="footer-col-title">Product</div>
+            <a href="#">Product</a>
+            <a href="#">Pricing</a>
+            <a href="#">Integrations</a>
+            <a href="#">API Docs</a>
+            <a href="#">Status</a>
+            <a href="#">Changelog</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Company</div>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Careers</a>
+            <a href="#">Press</a>
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2026 XYZ Technologies, Inc. All rights reserved.</div>
+        <div class="footer-badges">
+          <span class="footer-badge">SOC 2</span>
+          <span class="footer-badge">GDPR</span>
+          <span class="footer-badge">WCAG AA</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

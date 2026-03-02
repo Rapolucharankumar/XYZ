@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>XYZ — AI Visibility Overview Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="dashboard.css" />
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-logo">
+            <div class="sidebar-logo-text">XYZ</div>
+            <div class="sidebar-logo-sub">AI Visibility Intelligence</div>
+        </div>
+
+        <nav class="sidebar-nav">
+            <div class="nav-section-label">Platform</div>
+
+            <a class="nav-item active" href="dashboard.html">
+                <svg fill="none" viewBox="0 0 24 24">
+                    <rect x="3" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.5" />
+                    <rect x="14" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.5" />
+                    <rect x="14" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.5" />
+                    <rect x="3" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+                Overview
+            </a>
+
+            <a class="nav-item" href="#">
+                <svg fill="none" viewBox="0 0 24 24">
+                    <path
+                        d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Brand Monitor
+                <span class="nav-badge">3</span>
+            </a>
+
+            <a class="nav-item" href="#">
+                <svg fill="none" viewBox="0 0 24 24">
+                    <path
+                        d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Competitive Analysis
+            </a>
+
+            <a class="nav-item" href="#">
+                <svg fill="none" viewBox="0 0 24 24">
+                    <path d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Citation Gaps
+            </a>
+
+            <a class="nav-item" href="#">
+                <svg fill="none" viewBox="0 0 24 24">
+                    <path
+                        d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                AI Content
+            </a>
+
+            <div class="nav-section-label" style="margin-top:8px">Settings</div>
+
+            <a class="nav-item" href="#">
+                <svg fill="none" viewBox="0 0 24 24">
+                    <path
+                        d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Integrations
+            </a>
+
+            <a class="nav-item" href="#">
+                <svg fill="none" viewBox="0 0 24 24">
+                    <path
+                        d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+                Settings
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="user-row">
+                <div class="user-avatar">CK</div>
+                <div>
+                    <div class="user-name">Charan Kumar</div>
+                    <div class="user-plan">Growth Plan</div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Top Bar -->
+        <div class="topbar">
+            <div class="topbar-left">
+                <h1>AI Visibility Overview</h1>
+                <p>Chargebee · Last updated 4 minutes ago</p>
+            </div>
+            <div class="topbar-right">
+                <div class="time-filter">
+                    <button class="tf-btn">7d</button>
+                    <button class="tf-btn">30d</button>
+                    <button class="tf-btn active">90d</button>
+                    <button class="tf-btn">Custom</button>
+                </div>
+                <button class="topbar-btn">
+                    <svg width="14" height="14" fill="none" viewBox="0 0 24 24">
+                        <path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    Export Report
+                </button>
+            </div>
+        </div>
+
+        <!-- Dashboard Body -->
+        <div class="dashboard-content">
+
+            <!-- Alert Strip -->
+            <div class="alert-strip">
+                <div class="alert-strip-dot"></div>
+                <strong>New:</strong> Competitor A gained +6pts share of voice in "AI SEO tools" — action recommended
+                below.
+            </div>
+
+            <!-- KPI Row -->
+            <div class="kpi-row">
+                <div class="kpi-card highlight">
+                    <div class="kpi-label">AI Citation Rate</div>
+                    <div class="kpi-value">34%</div>
+                    <div class="kpi-change up">↑ +12% vs last 90d</div>
+                    <div class="kpi-period">vs 22% prior period</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">AI Share of Voice</div>
+                    <div class="kpi-value">28%</div>
+                    <div class="kpi-change up">↑ +8pts vs last period</div>
+                    <div class="kpi-period">vs 20% prior period</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">Competitor Gap</div>
+                    <div class="kpi-value">-6<span style="font-size:20px;color:#8A9BB0">pts</span></div>
+                    <div class="kpi-change down">↓ Gap narrowing</div>
+                    <div class="kpi-period">vs -14pts prior period</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-label">Engines Tracked</div>
+                    <div class="kpi-value">14<span style="font-size:18px;color:#8A9BB0">/14</span></div>
+                    <div class="kpi-change up">↑ All Active</div>
+                    <div class="kpi-period">Including Grok + DeepSeek</div>
+                </div>
+            </div>
+
+            <!-- Charts Row -->
+            <div class="charts-row">
+                <!-- Share of Voice Chart -->
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <div class="card-title">AI Share of Voice — 90 Days</div>
+                            <div class="card-sub">Weekly snapshot across all 14 engines</div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="card-btn">By Engine</button>
+                            <button class="card-btn">By Topic</button>
+                        </div>
+                    </div>
+                    <div class="chart-legend">
+                        <div class="legend-item">
+                            <div class="legend-dot" style="background:#00E5CC;border-radius:2px"></div>
+                            <span>Chargebee (You)</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-dot" style="background:#334666"></div>
+                            <span>Competitor A</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-dot" style="background:#243248"></div>
+                            <span>Competitor B</span>
+                        </div>
+                    </div>
+                    <div class="chart-wrap">
+                        <div class="chart-y-labels">
+                            <span>60%</span>
+                            <span>40%</span>
+                            <span>20%</span>
+                            <span>0%</span>
+                        </div>
+                        <svg viewBox="0 0 560 160" fill="none" style="padding-left:36px;overflow:visible">
+                            <!-- Grid lines -->
+                            <line x1="36" y1="15" x2="556" y2="15" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                            <line x1="36" y1="55" x2="556" y2="55" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                            <line x1="36" y1="95" x2="556" y2="95" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+                            <line x1="36" y1="135" x2="556" y2="135" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+
+                            <!-- Competitor B (dimmest) -->
+                            <polyline points="36,108 98,112 160,115 222,110 284,113 346,118 408,120 470,116 532,114"
+                                stroke="rgba(36,50,72,1)" stroke-width="1.5" fill="none" stroke-linecap="round"
+                                stroke-linejoin="round" stroke-dasharray="4,3" />
+
+                            <!-- Competitor A -->
+                            <polyline points="36,78 98,72 160,70 222,68 284,72 346,74 408,70 470,68 532,66"
+                                stroke="#334666" stroke-width="2" fill="none" stroke-linecap="round"
+                                stroke-linejoin="round" />
+
+                            <!-- Your Brand (dominant) -->
+                            <defs>
+                                <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+                                    <stop offset="0%" stop-color="#00E5CC" stop-opacity="0.6" />
+                                    <stop offset="100%" stop-color="#00E5CC" />
+                                </linearGradient>
+                                <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#00E5CC" stop-opacity="0.15" />
+                                    <stop offset="100%" stop-color="#00E5CC" stop-opacity="0" />
+                                </linearGradient>
+                            </defs>
+                            <polygon
+                                points="36,120 98,115 160,108 222,100 284,90 346,78 408,62 470,50 532,40 532,135 36,135"
+                                fill="url(#areaGrad)" />
+                            <polyline points="36,120 98,115 160,108 222,100 284,90 346,78 408,62 470,50 532,40"
+                                stroke="url(#lineGrad)" stroke-width="2.5" fill="none" stroke-linecap="round"
+                                stroke-linejoin="round" />
+
+                            <!-- Latest data point dot -->
+                            <circle cx="532" cy="40" r="5" fill="#00E5CC" />
+                            <circle cx="532" cy="40" r="10" fill="rgba(0,229,204,0.2)" />
+                            <text x="538" y="36" fill="#00E5CC" font-size="10" font-family="Inter,sans-serif"
+                                font-weight="600">28%</text>
+                        </svg>
+                    </div>
+                    <div class="chart-x-labels">
+                        <span>Wk 1</span><span>Wk 2</span><span>Wk 3</span><span>Wk 4</span>
+                        <span>Wk 5</span><span>Wk 6</span><span>Wk 7</span><span>Wk 8</span><span>Wk 9</span>
+                    </div>
+                </div>
+
+                <!-- Engine Breakdown -->
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <div class="card-title">Citation by AI Engine</div>
+                            <div class="card-sub">Your brand mention rate per engine</div>
+                        </div>
+                    </div>
+                    <div class="engine-bars">
+                        <div class="engine-row">
+                            <div class="engine-name">ChatGPT</div>
+                            <div class="engine-bar-wrap">
+                                <div class="engine-fill"
+                                    style="width:42%;background:linear-gradient(90deg,#00E5CC,#00A898)"></div>
+                            </div>
+                            <div class="engine-pct">42%</div>
+                        </div>
+                        <div class="engine-row">
+                            <div class="engine-name">Perplexity</div>
+                            <div class="engine-bar-wrap">
+                                <div class="engine-fill"
+                                    style="width:38%;background:linear-gradient(90deg,#00E5CC,#00A898)"></div>
+                            </div>
+                            <div class="engine-pct">38%</div>
+                        </div>
+                        <div class="engine-row">
+                            <div class="engine-name">Gemini</div>
+                            <div class="engine-bar-wrap">
+                                <div class="engine-fill"
+                                    style="width:29%;background:linear-gradient(90deg,#00B5A4,#009088)"></div>
+                            </div>
+                            <div class="engine-pct">29%</div>
+                        </div>
+                        <div class="engine-row">
+                            <div class="engine-name">Copilot</div>
+                            <div class="engine-bar-wrap">
+                                <div class="engine-fill"
+                                    style="width:21%;background:linear-gradient(90deg,#007A72,#006060)"></div>
+                            </div>
+                            <div class="engine-pct">21%</div>
+                        </div>
+                        <div class="engine-row">
+                            <div class="engine-name">Claude</div>
+                            <div class="engine-bar-wrap">
+                                <div class="engine-fill"
+                                    style="width:18%;background:linear-gradient(90deg,#005C58,#004848)"></div>
+                            </div>
+                            <div class="engine-pct">18%</div>
+                        </div>
+                        <div class="engine-row">
+                            <div class="engine-name">Others</div>
+                            <div class="engine-bar-wrap">
+                                <div class="engine-fill" style="width:12%;background:#1A2535"></div>
+                            </div>
+                            <div class="engine-pct">12%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Row -->
+            <div class="bottom-row">
+                <!-- Top Topics Panel -->
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <div class="card-title">Top Topics</div>
+                            <div class="card-sub">Brand citation rate per cluster</div>
+                        </div>
+                        <button class="card-btn">View All</button>
+                    </div>
+                    <div class="topics-list">
+                        <div class="topic-row">
+                            <div class="topic-name">AI SEO tools</div>
+                            <div class="topic-pct">67%</div>
+                            <div class="topic-arrow up">↑</div>
+                        </div>
+                        <div class="topic-row">
+                            <div class="topic-name">brand monitoring software</div>
+                            <div class="topic-pct">54%</div>
+                            <div class="topic-arrow up">↑</div>
+                        </div>
+                        <div class="topic-row">
+                            <div class="topic-name">answer engine optimisation</div>
+                            <div class="topic-pct">48%</div>
+                            <div class="topic-arrow up">↑</div>
+                        </div>
+                        <div class="topic-row">
+                            <div class="topic-name">AI search visibility</div>
+                            <div class="topic-pct">31%</div>
+                            <div class="topic-arrow down">↓</div>
+                        </div>
+                        <div class="topic-row">
+                            <div class="topic-name">competitor benchmarking</div>
+                            <div class="topic-pct">24%</div>
+                            <div class="topic-arrow up">↑</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recommended Actions -->
+                <div class="card" style="grid-column: span 2;">
+                    <div class="card-header">
+                        <div>
+                            <div class="card-title">AI-Recommended Actions</div>
+                            <div class="card-sub">Prioritised by projected impact on your share of voice</div>
+                        </div>
+                        <button class="card-btn">View All 12 Actions</button>
+                    </div>
+                    <div class="actions-list" style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px">
+                        <div class="action-card">
+                            <div class="action-header">
+                                <div class="action-title">Add FAQ schema to 3 product pages</div>
+                                <div class="priority-badge high">High</div>
+                            </div>
+                            <div class="action-desc">AI engines cite FAQ-structured pages 2.4× more in
+                                consideration-stage queries. Pages: /pricing, /integrations, /features.</div>
+                            <div class="action-impact">
+                                <div class="action-impact-val">+12% est. citation lift</div>
+                                <button class="action-btn">View Details</button>
+                            </div>
+                        </div>
+                        <div class="action-card">
+                            <div class="action-header">
+                                <div class="action-title">Publish XYZ vs Competitor comparison guide</div>
+                                <div class="priority-badge medium">Medium</div>
+                            </div>
+                            <div class="action-desc">Comparison content is cited in 38% of decision-stage AI responses.
+                                Target keyword: "XYZ alternatives".</div>
+                            <div class="action-impact">
+                                <div class="action-impact-val">+8% est. citation lift</div>
+                                <button class="action-btn">View Details</button>
+                            </div>
+                        </div>
+                        <div class="action-card">
+                            <div class="action-header">
+                                <div class="action-title">Update "About" page with authority signals</div>
+                                <div class="priority-badge quick">Quick Win</div>
+                            </div>
+                            <div class="action-desc">Add founding year, team size, customer count, and certifications.
+                                Structural signals AI engines use to gauge expertise.</div>
+                            <div class="action-impact">
+                                <div class="action-impact-val">+5% est. citation lift</div>
+                                <button class="action-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div><!-- /dashboard-content -->
+    </main>
+
+</body>
+
+</html>

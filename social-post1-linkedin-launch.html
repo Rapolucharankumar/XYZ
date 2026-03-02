@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>XYZ — Post 1 · LinkedIn Product Launch · 1200×627</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            width: 1200px;
+            height: 627px;
+            overflow: hidden;
+            background: #080C10;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .card {
+            width: 1200px;
+            height: 627px;
+            background: #080C10;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 52px 64px 44px;
+        }
+
+        /* Grid overlay */
+        .grid {
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(0, 229, 204, 0.035) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 229, 204, 0.035) 1px, transparent 1px);
+            background-size: 48px 48px;
+        }
+
+        /* Glow */
+        .glow-right {
+            position: absolute;
+            top: -80px;
+            right: -100px;
+            width: 520px;
+            height: 520px;
+            background: radial-gradient(circle, rgba(0, 229, 204, 0.13) 0%, transparent 65%);
+            pointer-events: none;
+        }
+
+        .glow-left {
+            position: absolute;
+            bottom: -60px;
+            left: -60px;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(0, 229, 204, 0.06) 0%, transparent 70%);
+        }
+
+        /* Top row */
+        .top-row {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            position: relative;
+            z-index: 2;
+        }
+
+        .logo {
+            font-family: 'Syne', sans-serif;
+            font-size: 26px;
+            font-weight: 800;
+            color: #F0F4F8;
+            letter-spacing: 0.04em;
+        }
+
+        .tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: rgba(0, 229, 204, 0.1);
+            border: 1px solid rgba(0, 229, 204, 0.25);
+            border-radius: 100px;
+            padding: 6px 14px;
+            font-size: 11px;
+            font-weight: 600;
+            color: #00E5CC;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .tag-dot {
+            width: 6px;
+            height: 6px;
+            background: #00E5CC;
+            border-radius: 50%;
+        }
+
+        /* Main content */
+        .main-content {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            gap: 64px;
+            align-items: flex-end;
+        }
+
+        .text-col {
+            flex: 1;
+        }
+
+        .intro {
+            font-size: 13px;
+            font-weight: 600;
+            color: #00E5CC;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+
+        h1 {
+            font-family: 'Syne', sans-serif;
+            font-size: 46px;
+            font-weight: 800;
+            color: #F0F4F8;
+            line-height: 1.08;
+            letter-spacing: -0.025em;
+            margin-bottom: 18px;
+        }
+
+        h1 span {
+            color: #00E5CC;
+        }
+
+        .body-copy {
+            font-size: 16px;
+            color: #8A9BB0;
+            line-height: 1.6;
+            max-width: 500px;
+        }
+
+        /* Visual panel */
+        .visual-col {
+            width: 340px;
+            flex-shrink: 0;
+        }
+
+        .dashboard-preview {
+            background: #111820;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 14px;
+            padding: 18px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .dashboard-preview::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #00E5CC, transparent);
+            opacity: 0.5;
+        }
+
+        .dp-header {
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #556070;
+            margin-bottom: 12px;
+        }
+
+        .dp-engines {
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+        }
+
+        .dp-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .dp-name {
+            width: 75px;
+            font-size: 11px;
+            font-weight: 500;
+            color: #8A9BB0;
+        }
+
+        .dp-bar-wrap {
+            flex: 1;
+            height: 5px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 3px;
+            overflow: hidden;
+        }
+
+        .dp-fill {
+            height: 100%;
+            border-radius: 3px;
+        }
+
+        .dp-pct {
+            font-size: 11px;
+            font-weight: 700;
+            color: #F0F4F8;
+            width: 30px;
+            text-align: right;
+        }
+
+        .dp-footer {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            margin-top: 14px;
+            padding-top: 12px;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .dp-footer-dot {
+            width: 7px;
+            height: 7px;
+            background: #00E5CC;
+            border-radius: 50%;
+            box-shadow: 0 0 8px #00E5CC;
+        }
+
+        .dp-footer-text {
+            font-size: 10px;
+            color: #556070;
+        }
+
+        /* Bottom row */
+        .bottom-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #00E5CC;
+            color: #080C10;
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            padding: 12px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            letter-spacing: 0.02em;
+        }
+
+        .cta-arrow {
+            font-size: 16px;
+        }
+
+        .url {
+            font-size: 13px;
+            font-weight: 500;
+            color: #556070;
+        }
+
+        .engines-list {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .engine-chip {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            border-radius: 100px;
+            padding: 5px 12px;
+            font-size: 11px;
+            font-weight: 500;
+            color: #8A9BB0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <div class="grid"></div>
+        <div class="glow-right"></div>
+        <div class="glow-left"></div>
+
+        <div class="top-row">
+            <div class="logo">XYZ</div>
+            <div class="tag">
+                <div class="tag-dot"></div> Introducing XYZ
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="text-col">
+                <div class="intro">New Platform Launch</div>
+                <h1>The AI Visibility Platform Your<br />Marketing Stack Has<br /><span>Been Missing.</span></h1>
+                <p class="body-copy">Track your brand across ChatGPT, Perplexity, Gemini, and 11 more AI engines. See
+                    who's winning AI search — and what it takes to get there.</p>
+            </div>
+            <div class="visual-col">
+                <div class="dashboard-preview">
+                    <div class="dp-header">AI Citation Rate · All Engines</div>
+                    <div class="dp-engines">
+                        <div class="dp-row">
+                            <div class="dp-name">ChatGPT</div>
+                            <div class="dp-bar-wrap">
+                                <div class="dp-fill"
+                                    style="width:78%;background:linear-gradient(90deg,#00E5CC,#00A898)"></div>
+                            </div>
+                            <div class="dp-pct">78%</div>
+                        </div>
+                        <div class="dp-row">
+                            <div class="dp-name">Perplexity</div>
+                            <div class="dp-bar-wrap">
+                                <div class="dp-fill"
+                                    style="width:61%;background:linear-gradient(90deg,#00C4B0,#009088)"></div>
+                            </div>
+                            <div class="dp-pct">61%</div>
+                        </div>
+                        <div class="dp-row">
+                            <div class="dp-name">Gemini</div>
+                            <div class="dp-bar-wrap">
+                                <div class="dp-fill" style="width:48%;background:#00786E"></div>
+                            </div>
+                            <div class="dp-pct">48%</div>
+                        </div>
+                        <div class="dp-row">
+                            <div class="dp-name">Copilot</div>
+                            <div class="dp-bar-wrap">
+                                <div class="dp-fill" style="width:34%;background:#00564E"></div>
+                            </div>
+                            <div class="dp-pct">34%</div>
+                        </div>
+                        <div class="dp-row">
+                            <div class="dp-name">Claude</div>
+                            <div class="dp-bar-wrap">
+                                <div class="dp-fill" style="width:22%;background:#003830"></div>
+                            </div>
+                            <div class="dp-pct">22%</div>
+                        </div>
+                        <div class="dp-row">
+                            <div class="dp-name">+ 9 more</div>
+                            <div class="dp-bar-wrap">
+                                <div class="dp-fill" style="width:15%;background:#1A2535"></div>
+                            </div>
+                            <div class="dp-pct">avg</div>
+                        </div>
+                    </div>
+                    <div class="dp-footer">
+                        <div class="dp-footer-dot"></div>
+                        <div class="dp-footer-text">Live · Updated 2m ago · 14 engines</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottom-row">
+            <div class="engines-list">
+                <span class="engine-chip">ChatGPT</span>
+                <span class="engine-chip">Perplexity</span>
+                <span class="engine-chip">Gemini</span>
+                <span class="engine-chip">Claude</span>
+                <span class="engine-chip">Copilot</span>
+                <span class="engine-chip">+9 more</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:24px;">
+                <span class="url">xyz.com</span>
+                <a class="cta-btn" href="#">Start Free <span class="cta-arrow">→</span></a>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

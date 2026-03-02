@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>XYZ — Post 2b · Stat Callout · Instagram 1080×1080</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            width: 1080px;
+            height: 1080px;
+            overflow: hidden;
+            background: #080C10;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .card {
+            width: 1080px;
+            height: 1080px;
+            background: #080C10;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 80px;
+        }
+
+        .bg-number {
+            position: absolute;
+            font-family: 'Syne', sans-serif;
+            font-size: 500px;
+            font-weight: 800;
+            color: rgba(0, 229, 204, 0.04);
+            line-height: 1;
+            letter-spacing: -0.06em;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            white-space: nowrap;
+            pointer-events: none;
+        }
+
+        .accent-top {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, transparent, #00E5CC 40%, #00E5CC 60%, transparent);
+        }
+
+        .logo-row {
+            position: absolute;
+            top: 44px;
+            left: 56px;
+        }
+
+        .logo {
+            font-family: 'Syne', sans-serif;
+            font-size: 22px;
+            font-weight: 800;
+            color: #F0F4F8;
+        }
+
+        .corner-url {
+            position: absolute;
+            top: 44px;
+            right: 56px;
+            font-size: 13px;
+            font-weight: 500;
+            color: #556070;
+        }
+
+        .stat-block {
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .stat-number {
+            font-family: 'Syne', sans-serif;
+            font-size: 240px;
+            font-weight: 800;
+            color: #00E5CC;
+            line-height: 0.85;
+            letter-spacing: -0.05em;
+            display: block;
+        }
+
+        .stat-percent {
+            font-size: 100px;
+            color: #00C4B0;
+        }
+
+        .stat-label {
+            font-size: 26px;
+            font-weight: 500;
+            color: #F0F4F8;
+            line-height: 1.4;
+            margin: 20px auto 0;
+            max-width: 680px;
+        }
+
+        .stat-source {
+            font-size: 14px;
+            font-weight: 600;
+            color: #556070;
+            margin-top: 14px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .supporting-block {
+            position: absolute;
+            bottom: 80px;
+            left: 0;
+            right: 0;
+            display: flex;
+            justify-content: center;
+            z-index: 2;
+        }
+
+        .supporting-inner {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            border-radius: 100px;
+            padding: 16px 40px;
+            text-align: center;
+        }
+
+        .supporting-text {
+            font-size: 17px;
+            color: #8A9BB0;
+            font-weight: 400;
+        }
+
+        .supporting-text strong {
+            color: #F0F4F8;
+            font-weight: 600;
+        }
+
+        .cta-line {
+            font-size: 16px;
+            font-weight: 700;
+            color: #00E5CC;
+            margin-top: 6px;
+        }
+
+        .decor-line {
+            position: absolute;
+            left: 56px;
+            right: 56px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(0, 229, 204, 0.12), transparent);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <div class="accent-top"></div>
+        <div class="bg-number">68</div>
+
+        <div class="logo-row">
+            <div class="logo">XYZ</div>
+        </div>
+        <div class="corner-url">xyz.com</div>
+
+        <div class="decor-line" style="top:120px"></div>
+        <div class="decor-line" style="bottom:160px"></div>
+
+        <div class="stat-block">
+            <span class="stat-number">68<span class="stat-percent">%</span></span>
+            <p class="stat-label">of B2B buyers now use AI assistants in their research phase.</p>
+            <p class="stat-source">Gartner · 2025</p>
+        </div>
+
+        <div class="supporting-block">
+            <div class="supporting-inner">
+                <p class="supporting-text">Only <strong>12% of brands</strong> have an AI visibility strategy.</p>
+                <p class="cta-line">Which side are you on? →</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

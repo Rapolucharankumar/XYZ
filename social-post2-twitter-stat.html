@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>XYZ — Post 2 · Stat Callout · Twitter 1200×675</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            width: 1200px;
+            height: 675px;
+            overflow: hidden;
+            background: #080C10;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .card {
+            width: 1200px;
+            height: 675px;
+            background: #080C10;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 80px;
+        }
+
+        /* Background number */
+        .bg-number {
+            position: absolute;
+            font-family: 'Syne', sans-serif;
+            font-size: 420px;
+            font-weight: 800;
+            color: rgba(0, 229, 204, 0.04);
+            line-height: 1;
+            letter-spacing: -0.06em;
+            bottom: -80px;
+            left: 50%;
+            transform: translateX(-50%);
+            white-space: nowrap;
+            pointer-events: none;
+            user-select: none;
+        }
+
+        /* Left accent line */
+        .accent-line {
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: linear-gradient(180deg, transparent 0%, #00E5CC 30%, #00E5CC 70%, transparent 100%);
+        }
+
+        /* Top logo */
+        .logo-row {
+            position: absolute;
+            top: 36px;
+            left: 52px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .logo {
+            font-family: 'Syne', sans-serif;
+            font-size: 20px;
+            font-weight: 800;
+            color: #F0F4F8;
+        }
+
+        /* Source tag top right */
+        .source-tag {
+            position: absolute;
+            top: 36px;
+            right: 52px;
+            font-size: 12px;
+            font-weight: 500;
+            color: #556070;
+        }
+
+        /* Main stat */
+        .stat-block {
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .stat-number {
+            font-family: 'Syne', sans-serif;
+            font-size: 200px;
+            font-weight: 800;
+            color: #00E5CC;
+            line-height: 0.9;
+            letter-spacing: -0.05em;
+            display: block;
+            margin-bottom: 0;
+        }
+
+        .stat-label {
+            font-size: 22px;
+            font-weight: 500;
+            color: #F0F4F8;
+            line-height: 1.4;
+            max-width: 700px;
+            margin: 8px auto 0;
+        }
+
+        .stat-source {
+            font-size: 13px;
+            font-weight: 500;
+            color: #556070;
+            margin-top: 10px;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        /* Bottom supporting line */
+        .supporting {
+            position: absolute;
+            bottom: 52px;
+            left: 0;
+            right: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0;
+            z-index: 2;
+        }
+
+        .supporting-inner {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            border-radius: 100px;
+            padding: 12px 36px;
+        }
+
+        .supporting-text {
+            font-size: 15px;
+            color: #8A9BB0;
+            font-weight: 400;
+        }
+
+        .supporting-text strong {
+            color: #F0F4F8;
+            font-weight: 600;
+        }
+
+        .supporting-cta {
+            font-size: 14px;
+            font-weight: 700;
+            color: #00E5CC;
+            white-space: nowrap;
+        }
+
+        .sep {
+            width: 1px;
+            height: 20px;
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        /* Corner url */
+        .corner-url {
+            position: absolute;
+            bottom: 36px;
+            right: 52px;
+            font-size: 12px;
+            color: #556070;
+            z-index: 2;
+        }
+
+        /* Horizontal rule decorative */
+        .decor-lines {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+        }
+
+        .decor-h {
+            position: absolute;
+            left: 40px;
+            right: 40px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(0, 229, 204, 0.12), transparent);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <div class="accent-line"></div>
+        <div class="bg-number">68</div>
+
+        <div class="logo-row">
+            <div class="logo">XYZ</div>
+        </div>
+
+        <div class="source-tag">Gartner, 2025</div>
+
+        <div class="stat-block">
+            <span class="stat-number">68<span style="font-size:80px;color:#00C4B0">%</span></span>
+            <p class="stat-label">of B2B buyers now use AI assistants<br />in their research phase.</p>
+            <p class="stat-source">Gartner · 2025</p>
+        </div>
+
+        <div class="supporting">
+            <div class="supporting-inner">
+                <span class="supporting-text">Only <strong>12% of brands</strong> have an AI visibility strategy.</span>
+                <div class="sep"></div>
+                <span class="supporting-cta">Which side are you on? →</span>
+            </div>
+        </div>
+
+        <div class="corner-url">xyz.com</div>
+
+        <div class="decor-lines">
+            <div class="decor-h" style="top:90px"></div>
+            <div class="decor-h" style="bottom:90px"></div>
+        </div>
+    </div>
+</body>
+
+</html>

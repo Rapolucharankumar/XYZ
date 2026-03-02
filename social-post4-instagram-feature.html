@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>XYZ — Post 4 · Feature Highlight · Instagram Portrait 1080×1350</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            width: 1080px;
+            height: 1350px;
+            overflow: hidden;
+            background: #080C10;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .card {
+            width: 1080px;
+            height: 1350px;
+            background: #080C10;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            padding: 56px 64px 52px;
+        }
+
+        /* Grid bg */
+        .grid {
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(0, 229, 204, 0.035) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 229, 204, 0.035) 1px, transparent 1px);
+            background-size: 54px 54px;
+            mask-image: radial-gradient(ellipse 100% 60% at 50% 0%, black 50%, transparent 100%);
+        }
+
+        /* Top glow */
+        .glow-top {
+            position: absolute;
+            top: -120px;
+            left: -80px;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(0, 229, 204, 0.1) 0%, transparent 65%);
+        }
+
+        .glow-bottom {
+            position: absolute;
+            bottom: -80px;
+            right: -80px;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(0, 229, 204, 0.07) 0%, transparent 65%);
+        }
+
+        /* Nav row */
+        .top-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+            z-index: 2;
+            margin-bottom: 56px;
+        }
+
+        .logo {
+            font-family: 'Syne', sans-serif;
+            font-size: 22px;
+            font-weight: 800;
+            color: #F0F4F8;
+        }
+
+        .feature-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: rgba(0, 229, 204, 0.1);
+            border: 1px solid rgba(0, 229, 204, 0.25);
+            border-radius: 100px;
+            padding: 6px 14px;
+            font-size: 11px;
+            font-weight: 600;
+            color: #00E5CC;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .tag-dot {
+            width: 6px;
+            height: 6px;
+            background: #00E5CC;
+            border-radius: 50%;
+        }
+
+        /* Feature section */
+        .feature-label {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #00E5CC;
+            margin-bottom: 16px;
+            position: relative;
+            z-index: 2;
+        }
+
+        h1 {
+            font-family: 'Syne', sans-serif;
+            font-size: 60px;
+            font-weight: 800;
+            color: #F0F4F8;
+            line-height: 1.06;
+            letter-spacing: -0.03em;
+            margin-bottom: 24px;
+            position: relative;
+            z-index: 2;
+        }
+
+        h1 span {
+            color: #00E5CC;
+        }
+
+        .copy {
+            font-size: 19px;
+            color: #8A9BB0;
+            line-height: 1.65;
+            margin-bottom: 48px;
+            max-width: 720px;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Citation Gap Visual */
+        .gap-visual {
+            position: relative;
+            z-index: 2;
+            margin-bottom: 48px;
+            flex: 1;
+        }
+
+        .gap-visual-inner {
+            background: #111820;
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            border-radius: 16px;
+            padding: 28px 32px;
+            height: 100%;
+            min-height: 340px;
+        }
+
+        .gap-visual-inner::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #00E5CC, transparent);
+            opacity: 0.4;
+            border-radius: 16px 16px 0 0;
+        }
+
+        .gv-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 24px;
+        }
+
+        .gv-title {
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #556070;
+        }
+
+        .gv-badge {
+            background: rgba(255, 79, 107, 0.12);
+            border: 1px solid rgba(255, 79, 107, 0.2);
+            color: #FF4F6B;
+            font-size: 10px;
+            font-weight: 700;
+            padding: 3px 10px;
+            border-radius: 100px;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+
+        /* Two-column comparison */
+        .gap-cols {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .gap-col {
+            padding: 18px;
+            border-radius: 10px;
+        }
+
+        .gap-col.winner {
+            background: rgba(0, 229, 204, 0.06);
+            border: 1px solid rgba(0, 229, 204, 0.15);
+        }
+
+        .gap-col.loser {
+            background: rgba(255, 79, 107, 0.05);
+            border: 1px solid rgba(255, 79, 107, 0.12);
+        }
+
+        .gap-col-label {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            margin-bottom: 14px;
+        }
+
+        .gap-col.winner .gap-col-label {
+            color: #00E5CC;
+        }
+
+        .gap-col.loser .gap-col-label {
+            color: #FF4F6B;
+        }
+
+        .cited-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+
+        .cited-icon {
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            margin-top: 1px;
+            font-size: 10px;
+            font-weight: 700;
+        }
+
+        .cited-icon.ok {
+            background: rgba(0, 229, 204, 0.15);
+            color: #00E5CC;
+        }
+
+        .cited-icon.missing {
+            background: rgba(255, 79, 107, 0.15);
+            color: #FF4F6B;
+        }
+
+        .cited-text {
+            font-size: 13px;
+            color: #8A9BB0;
+            line-height: 1.4;
+        }
+
+        .cited-text strong {
+            color: #F0F4F8;
+        }
+
+        .gap-divider {
+            border: none;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            margin: 20px 0;
+        }
+
+        /* Engine bar within comparison */
+        .eng-label {
+            font-size: 11px;
+            font-weight: 600;
+            color: #556070;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .engine-mini-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 7px;
+        }
+
+        .engine-mini-name {
+            width: 64px;
+            font-size: 11px;
+            color: #8A9BB0;
+        }
+
+        .engine-mini-bar {
+            flex: 1;
+            height: 4px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 2px;
+            overflow: hidden;
+        }
+
+        .engine-mini-fill {
+            height: 100%;
+            border-radius: 2px;
+        }
+
+        .engine-mini-pct {
+            font-size: 11px;
+            font-weight: 700;
+            color: #F0F4F8;
+            width: 28px;
+            text-align: right;
+        }
+
+        /* bottom CTA bar */
+        .bottom-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+            z-index: 2;
+            padding-top: 32px;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .tagline {
+            font-family: 'Syne', sans-serif;
+            font-size: 22px;
+            font-weight: 700;
+            color: #F0F4F8;
+        }
+
+        .tagline span {
+            color: #00E5CC;
+        }
+
+        .cta-btn {
+            background: #00E5CC;
+            color: #080C10;
+            font-size: 14px;
+            font-weight: 700;
+            padding: 13px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .url {
+            font-size: 13px;
+            color: #556070;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <div class="grid"></div>
+        <div class="glow-top"></div>
+        <div class="glow-bottom"></div>
+
+        <div class="top-row">
+            <div class="logo">XYZ</div>
+            <div class="feature-tag">
+                <div class="tag-dot"></div>Feature Spotlight
+            </div>
+        </div>
+
+        <div class="feature-label">Citation Gap Analysis</div>
+
+        <h1>Know exactly what<br />AI is citing — and<br />what it's <span>ignoring.</span></h1>
+
+        <p class="copy">
+            Stop guessing. Start knowing. XYZ's Citation Gap Analysis maps every AI-cited asset in your category. Fix
+            the gaps. Win the answers.
+        </p>
+
+        <!-- Gap Visual -->
+        <div class="gap-visual">
+            <div class="gap-visual-inner">
+                <div class="gv-header">
+                    <div class="gv-title">Citation Gap Report · Your Category</div>
+                    <div class="gv-badge">3 gaps found</div>
+                </div>
+
+                <div class="gap-cols">
+                    <div class="gap-col winner">
+                        <div class="gap-col-label">✓ Competitor cited by AI</div>
+                        <div class="cited-item">
+                            <div class="cited-icon ok">✓</div>
+                            <div class="cited-text"><strong>Comprehensive FAQ page</strong> with schema markup — cited
+                                in 42% of answers</div>
+                        </div>
+                        <div class="cited-item">
+                            <div class="cited-icon ok">✓</div>
+                            <div class="cited-text"><strong>Comparison guide</strong> vs alternatives — cited in 38% of
+                                answers</div>
+                        </div>
+                        <div class="cited-item">
+                            <div class="cited-icon ok">✓</div>
+                            <div class="cited-text"><strong>Case study page</strong> with outcome data — cited in 29% of
+                                answers</div>
+                        </div>
+                    </div>
+
+                    <div class="gap-col loser">
+                        <div class="gap-col-label">✗ Your brand missing here</div>
+                        <div class="cited-item">
+                            <div class="cited-icon missing">✗</div>
+                            <div class="cited-text"><strong>No FAQ schema</strong> on product pages — missing from AI
+                                results</div>
+                        </div>
+                        <div class="cited-item">
+                            <div class="cited-icon missing">✗</div>
+                            <div class="cited-text"><strong>No comparison content</strong> targeting decision-stage
+                                queries</div>
+                        </div>
+                        <div class="cited-item">
+                            <div class="cited-icon missing">✗</div>
+                            <div class="cited-text"><strong>Case studies lack</strong> structured outcome metrics</div>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="gap-divider" />
+
+                <div class="eng-label">Your citation rate by engine</div>
+                <div class="engine-mini-row">
+                    <div class="engine-mini-name">ChatGPT</div>
+                    <div class="engine-mini-bar">
+                        <div class="engine-mini-fill"
+                            style="width:34%;background:linear-gradient(90deg,#00E5CC,#00A898)"></div>
+                    </div>
+                    <div class="engine-mini-pct">34%</div>
+                </div>
+                <div class="engine-mini-row">
+                    <div class="engine-mini-name">Perplexity</div>
+                    <div class="engine-mini-bar">
+                        <div class="engine-mini-fill" style="width:28%;background:#00786E"></div>
+                    </div>
+                    <div class="engine-mini-pct">28%</div>
+                </div>
+                <div class="engine-mini-row">
+                    <div class="engine-mini-name">Gemini</div>
+                    <div class="engine-mini-bar">
+                        <div class="engine-mini-fill" style="width:18%;background:#00564E"></div>
+                    </div>
+                    <div class="engine-mini-pct">18%</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottom-bar">
+            <div>
+                <div class="tagline">Fix the gap. <span>Win answers.</span></div>
+                <div class="url" style="margin-top:4px">xyz.com</div>
+            </div>
+            <a class="cta-btn" href="#">Start Free →</a>
+        </div>
+    </div>
+</body>
+
+</html>
